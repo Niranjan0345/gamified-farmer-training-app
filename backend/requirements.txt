@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+pyngrok
+nest-asyncio
+python-multipart
+pydub
+SpeechRecognition
+groq
+google-generativeai
+elevenlabs<1.0
+torch
+torchvision
+torchaudio
+gtts
+librosa==0.9.2
+opencv-python
